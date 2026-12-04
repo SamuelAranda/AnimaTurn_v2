@@ -23,11 +23,20 @@ TIPOS_JUGADOR = {"jugador", "aliado"}
 TIPOS_ENEMIGO = {"enemigo", "pnj"}
 TIPOS_VALIDOS = TIPOS_JUGADOR | TIPOS_ENEMIGO
 
-DANOS_TIPOS = ["Filo", "Contundente", "Penetrante", "Calor", "Electricidad", "Frio", "Energia"]
+DANOS_TIPOS = [
+    "Filo",
+    "Contundente",
+    "Penetrante",
+    "Calor",
+    "Electricidad",
+    "Frio",
+    "Energia",
+]
 
 # Catálogos cargados en memoria
 ARMORS = {}
 ENEMIES = []
+
 
 def cargar_catalogos():
     global ARMORS, ENEMIES
@@ -38,10 +47,13 @@ def cargar_catalogos():
         print("ERROR cargando armors.json:", e)
     try:
         data_e = json.loads(Path("enemies.json").read_text(encoding="utf-8"))
-        ENEMIES = data_e.get("enemies", []) if isinstance(data_e, dict) else (data_e or [])
+        ENEMIES = (
+            data_e.get("enemies", []) if isinstance(data_e, dict) else (data_e or [])
+        )
     except Exception as e:
         ENEMIES = []
         print("ERROR cargando enemies.json:", e)
+
 
 # Colores admitidos para los Estados/Tags personalizados.
 ESTADOS_COLORES = {"rojo", "verde", "amarillo", "azul", "naranja", "morado"}
@@ -120,8 +132,13 @@ def migrar_personaje(personaje):
         personaje["defensa"] = personaje.get("parada", 0) or 0
 
     for clave, defecto in (
-        ("velocidad", 0), ("estilo", 0), ("ta", 0), ("ataque", 0),
-        ("dano", 0), ("zeon", 0), ("ki", 0),
+        ("velocidad", 0),
+        ("estilo", 0),
+        ("ta", 0),
+        ("ataque", 0),
+        ("dano", 0),
+        ("zeon", 0),
+        ("ki", 0),
     ):
         personaje.setdefault(clave, defecto)
     personaje.setdefault("acumulacion", False)
@@ -156,16 +173,6 @@ def esta_debil(personaje):
 
 def esta_caido(personaje):
     return (personaje.get("vida_actual", 0) or 0) <= 0
-
-
-def ta_efectiva(personaje, reduccion=0):
-    """TA interna: siempre mínimo 1, aunque el personaje tenga TA 0.
-
-    La reducción de armadura del ataque baja la TA enemiga, sin bajarla nunca de 1.
-    """
-    ta = int(personaje.get("ta", 0) or 0)
-    reduccion = max(0, int(reduccion or 0))
-    return max(1, ta - reduccion)
 
 
 def datos_ficha(personaje):
@@ -254,21 +261,25 @@ def ronda_publica(ronda):
 
 
 async def enviar_personajes():
-    await broadcast({
-        "type": "personajes",
-        "data": [datos_personaje_publicos(p) for p in personajes],
-    })
+    await broadcast(
+        {
+            "type": "personajes",
+            "data": [datos_personaje_publicos(p) for p in personajes],
+        }
+    )
 
 
 async def enviar_estado_inicial(ws: WebSocket):
     ronda = rondas[ronda_actual] if rondas else None
-    await ws.send_json({
-        "type": "init",
-        "personajes": [datos_personaje_publicos(p) for p in personajes],
-        "ronda_actual": ronda_publica(ronda) if ronda else None,
-        "indice_turno": turno_actual,
-        "hay_sesion": bool(rondas),
-    })
+    await ws.send_json(
+        {
+            "type": "init",
+            "personajes": [datos_personaje_publicos(p) for p in personajes],
+            "ronda_actual": ronda_publica(ronda) if ronda else None,
+            "indice_turno": turno_actual,
+            "hay_sesion": bool(rondas),
+        }
+    )
 
 
 def mostrar_direcciones():
@@ -332,14 +343,16 @@ async def websocket_endpoint(ws: WebSocket):
                 personajes.append(personaje)
                 if rondas:
                     # Sin turno en la ronda actual: entra a partir de la siguiente.
-                    for ronda in rondas[ronda_actual + 1:]:
+                    for ronda in rondas[ronda_actual + 1 :]:
                         ronda["turnos"].append(crear_turno_personaje(personaje))
                         recalcular_sorpresas(ronda["turnos"], ronda["ronda"])
 
-                await broadcast({
-                    "type": "add",
-                    "personaje": datos_personaje_publicos(personaje),
-                })
+                await broadcast(
+                    {
+                        "type": "add",
+                        "personaje": datos_personaje_publicos(personaje),
+                    }
+                )
                 guardar_estado()
                 await enviar_personajes()
                 if rondas:
@@ -360,12 +373,16 @@ async def websocket_endpoint(ws: WebSocket):
                 try:
                     personaje_id = int(data.get("id", 0) or 0)
                 except (TypeError, ValueError):
-                    await ws.send_json({"type": "error", "message": "ID de personaje no válido."})
+                    await ws.send_json(
+                        {"type": "error", "message": "ID de personaje no válido."}
+                    )
                     continue
 
                 personajes[:] = [p for p in personajes if p["id"] != personaje_id]
                 for ronda in rondas:
-                    ronda["turnos"] = [t for t in ronda["turnos"] if t["id"] != personaje_id]
+                    ronda["turnos"] = [
+                        t for t in ronda["turnos"] if t["id"] != personaje_id
+                    ]
                     recalcular_sorpresas(ronda["turnos"], ronda["ronda"])
                 normalizar_turno_actual()
                 await broadcast({"type": "delete", "id": personaje_id})
@@ -376,17 +393,28 @@ async def websocket_endpoint(ws: WebSocket):
 
             elif message_type == "set_active":
                 if not rondas:
-                    await ws.send_json({"type": "error", "message": "Genera la iniciativa primero."})
+                    await ws.send_json(
+                        {"type": "error", "message": "Genera la iniciativa primero."}
+                    )
                     continue
                 try:
                     personaje_id = int(data.get("id"))
                 except (TypeError, ValueError):
-                    await ws.send_json({"type": "error", "message": "ID de personaje no válido."})
+                    await ws.send_json(
+                        {"type": "error", "message": "ID de personaje no válido."}
+                    )
                     continue
                 turnos = rondas[ronda_actual].get("turnos", [])
-                nuevo_indice = next((i for i, t in enumerate(turnos) if t["id"] == personaje_id), None)
+                nuevo_indice = next(
+                    (i for i, t in enumerate(turnos) if t["id"] == personaje_id), None
+                )
                 if nuevo_indice is None:
-                    await ws.send_json({"type": "error", "message": "El personaje no está en la ronda actual."})
+                    await ws.send_json(
+                        {
+                            "type": "error",
+                            "message": "El personaje no está en la ronda actual.",
+                        }
+                    )
                     continue
                 turno_actual = nuevo_indice
                 guardar_estado()
@@ -412,13 +440,19 @@ async def websocket_endpoint(ws: WebSocket):
                 try:
                     personaje_id = int(data.get("id"))
                 except (TypeError, ValueError):
-                    await ws.send_json({"type": "error", "message": "ID de personaje no válido."})
+                    await ws.send_json(
+                        {"type": "error", "message": "ID de personaje no válido."}
+                    )
                     continue
                 personaje = buscar_personaje(personaje_id)
                 if not personaje:
-                    await ws.send_json({"type": "error", "message": "Personaje no encontrado."})
+                    await ws.send_json(
+                        {"type": "error", "message": "Personaje no encontrado."}
+                    )
                     continue
-                await ws.send_json({"type": "character", "personaje": datos_privados(personaje)})
+                await ws.send_json(
+                    {"type": "character", "personaje": datos_privados(personaje)}
+                )
 
             elif message_type == "update_character":
                 error = actualizar_personaje(data)
@@ -518,7 +552,10 @@ def construir_personaje(raw):
             defensa = 0
     except (TypeError, ValueError):
         if tipo in TIPOS_ENEMIGO:
-            return None, "Revisa los valores. Vida, TA, Ataque y Defensa son obligatorios."
+            return (
+                None,
+                "Revisa los valores. Vida, TA, Ataque y Defensa son obligatorios.",
+            )
         return None, "Revisa los valores. Puntos de Vida y TA son obligatorios."
 
     armadura = str(raw.get("armadura", "")).strip()
@@ -663,11 +700,13 @@ async def enviar_ronda_actual():
         return
     normalizar_turno_actual()
     ronda = rondas[ronda_actual]
-    await broadcast({
-        "type": "ronda",
-        "data": ronda_publica(ronda),
-        "indice_turno": turno_actual,
-    })
+    await broadcast(
+        {
+            "type": "ronda",
+            "data": ronda_publica(ronda),
+            "indice_turno": turno_actual,
+        }
+    )
 
 
 def buscar_turno(personaje_id):
@@ -712,12 +751,16 @@ def resolver_ataque(data, contraataque=False):
     objetivo_turno = buscar_turno(objetivo_id)
 
     if not atacante or not objetivo or not atacante_turno or not objetivo_turno:
-        return {"error": "El atacante o el objetivo no están disponibles en la ronda actual."}
+        return {
+            "error": "El atacante o el objetivo no están disponibles en la ronda actual."
+        }
 
     if not contraataque:
         turnos_actuales = rondas[ronda_actual].get("turnos", []) if rondas else []
         if not turnos_actuales or turnos_actuales[turno_actual]["id"] != atacante_id:
-            return {"error": "Solo puede actuar el personaje cuyo marcador de turno está activo."}
+            return {
+                "error": "Solo puede actuar el personaje cuyo marcador de turno está activo."
+            }
 
     if atacante_id == objetivo_id:
         return {"error": "Un personaje no puede atacarse a sí mismo."}
@@ -776,6 +819,7 @@ def resolver_ataque(data, contraataque=False):
     # Calcular TA por tipo de daño usando armadura del objetivo
     arm_obj = objetivo.get("armadura", "") if isinstance(objetivo, dict) else ""
     lleva_armadura = bool(arm_obj)
+
     ta_tipo_catalogo = 0
     if lleva_armadura and ARMORS:
         vals = ARMORS.get(arm_obj) or {}
@@ -783,8 +827,12 @@ def resolver_ataque(data, contraataque=False):
             ta_tipo_catalogo = int(vals.get(tipo_dano, 0) or 0)
         except Exception:
             ta_tipo_catalogo = 0
-    ta_a_usar = ta_tipo_catalogo + (1 if lleva_armadura else 0)
-    ta_aplicada = max(1, ta_a_usar - reduccion_armadura)
+
+    # TA base mínima 2 + TA proporcionada por la armadura
+    ta_a_usar = 2 + ta_tipo_catalogo
+
+    # Aplicar reducción de armadura sin bajar nunca de 2
+    ta_aplicada = max(2, ta_a_usar - reduccion_armadura)
 
     if porcentaje <= -10:
         resultado["estado"] = "contraataque"
@@ -825,26 +873,28 @@ def resolver_ataque(data, contraataque=False):
     caido = objetivo["vida_actual"] <= 0
     critico = (not caido) and vida_antes > 0 and dano_total >= 0.5 * vida_antes
 
-    resultado.update({
-        "estado": "golpe",
-        "impacto": True,
-        "ta": objetivo.get("ta", 0),
-        "reduccion_armadura": reduccion_armadura,
-        "ta_efectiva": ta_aplicada,
-        "porcentaje_post_ta": porcentaje_post_ta,
-        "dano_base": dano_base,
-        "dano_total": dano_total,
-        "vida_antes": vida_antes,
-        "vida_actual": objetivo["vida_actual"],
-        "critico": critico,
-        "caido": caido,
-        "a_la_defensiva": objetivo.get("a_la_defensiva", False),
-        "mensaje": f"Golpe: {porcentaje_post_ta}% de {dano_base:g} = {dano_total:g} daño.",
-        "tipo_dano": tipo_dano,
-        "ta_tipo_catalogo": ta_tipo_catalogo,
-        "lleva_armadura": lleva_armadura,
-        "ta_a_usar": ta_a_usar,
-    })
+    resultado.update(
+        {
+            "estado": "golpe",
+            "impacto": True,
+            "ta": objetivo.get("ta", 0),
+            "reduccion_armadura": reduccion_armadura,
+            "ta_efectiva": ta_aplicada,
+            "porcentaje_post_ta": porcentaje_post_ta,
+            "dano_base": dano_base,
+            "dano_total": dano_total,
+            "vida_antes": vida_antes,
+            "vida_actual": objetivo["vida_actual"],
+            "critico": critico,
+            "caido": caido,
+            "a_la_defensiva": objetivo.get("a_la_defensiva", False),
+            "mensaje": f"Golpe: {porcentaje_post_ta}% de {dano_base:g} = {dano_total:g} daño.",
+            "tipo_dano": tipo_dano,
+            "ta_tipo_catalogo": ta_tipo_catalogo,
+            "lleva_armadura": lleva_armadura,
+            "ta_a_usar": ta_a_usar,
+        }
+    )
     return resultado
 
 
