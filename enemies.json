@@ -11,7 +11,7 @@
             "defense": 20,
             "hp_max": 70,
             "hp_current": 70,
-            "armor": "",
+            "armor": "No",
             "damage": 10,
             "weapon": "No",
             "stats": {
@@ -56,7 +56,7 @@
             "defense": 30,
             "hp_max": 80,
             "hp_current": 80,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Arco",
             "stats": {
@@ -105,7 +105,7 @@
             "defense": 10,
             "hp_max": 70,
             "hp_current": 70,
-            "armor": "",
+            "armor": "No",
             "damage": 10,
             "weapon": "No",
             "stats": {
@@ -201,7 +201,7 @@
             "defense": 20,
             "hp_max": 80,
             "hp_current": 80,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Daga",
             "stats": {
@@ -249,7 +249,7 @@
             "defense": 10,
             "hp_max": 80,
             "hp_current": 80,
-            "armor": "",
+            "armor": "No",
             "damage": 10,
             "weapon": "Manos",
             "stats": {
@@ -343,7 +343,7 @@
             "defense": 50,
             "hp_max": 100,
             "hp_current": 100,
-            "armor": "",
+            "armor": "No",
             "damage": 25,
             "weapon": "Estilete",
             "stats": {
@@ -391,7 +391,7 @@
             "defense": 10,
             "hp_max": 70,
             "hp_current": 70,
-            "armor": "",
+            "armor": "No",
             "damage": 10,
             "weapon": "No",
             "stats": {
@@ -483,7 +483,7 @@
             "defense": 100,
             "hp_max": 70,
             "hp_current": 70,
-            "armor": "",
+            "armor": "No",
             "damage": 45,
             "weapon": "Estoque",
             "stats": {
@@ -534,7 +534,7 @@
             "defense": 60,
             "hp_max": 80,
             "hp_current": 80,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Garrote",
             "stats": {
@@ -578,7 +578,7 @@
             "defense": 70,
             "hp_max": 105,
             "hp_current": 105,
-            "armor": "",
+            "armor": "No",
             "damage": 40,
             "weapon": "Espada corta",
             "stats": {
@@ -623,7 +623,7 @@
             "defense": 110,
             "hp_max": 115,
             "hp_current": 115,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Daga",
             "stats": {
@@ -671,7 +671,7 @@
             "defense": 60,
             "hp_max": 105,
             "hp_current": 105,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Daga",
             "stats": {
@@ -717,7 +717,7 @@
             "defense": 130,
             "hp_max": 125,
             "hp_current": 125,
-            "armor": "",
+            "armor": "No",
             "damage": 40,
             "weapon": "Espada corta",
             "stats": {
@@ -765,7 +765,7 @@
             "defense": 100,
             "hp_max": 115,
             "hp_current": 115,
-            "armor": "",
+            "armor": "No",
             "damage": 40,
             "weapon": "Tanto",
             "stats": {
@@ -811,7 +811,7 @@
             "defense": 140,
             "hp_max": 125,
             "hp_current": 125,
-            "armor": "",
+            "armor": "No",
             "damage": 40,
             "weapon": "Tanto",
             "stats": {
@@ -857,7 +857,7 @@
             "defense": 200,
             "hp_max": 150,
             "hp_current": 150,
-            "armor": "",
+            "armor": "No",
             "damage": 55,
             "weapon": "Tanto",
             "stats": {
@@ -905,7 +905,7 @@
             "defense": 60,
             "hp_max": 75,
             "hp_current": 75,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Daga",
             "stats": {
@@ -954,7 +954,7 @@
             "defense": 120,
             "hp_max": 85,
             "hp_current": 85,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Daga",
             "stats": {
@@ -1004,7 +1004,7 @@
             "defense": 140,
             "hp_max": 95,
             "hp_current": 95,
-            "armor": "",
+            "armor": "No",
             "damage": 25,
             "weapon": "Estilete",
             "stats": {
@@ -1055,7 +1055,7 @@
             "defense": 200,
             "hp_max": 125,
             "hp_current": 125,
-            "armor": "",
+            "armor": "No",
             "damage": 40,
             "weapon": "Espada corta",
             "stats": {
@@ -1236,7 +1236,7 @@
             "defense": 80,
             "hp_max": 105,
             "hp_current": 105,
-            "armor": "",
+            "armor": "No",
             "damage": 40,
             "weapon": "Arco corto",
             "stats": {
@@ -1496,7 +1496,7 @@
             "defense": 0,
             "hp_max": 75,
             "hp_current": 75,
-            "armor": "",
+            "armor": "No",
             "damage": 0,
             "weapon": "No",
             "stats": {
@@ -1546,7 +1546,7 @@
             "defense": 0,
             "hp_max": 85,
             "hp_current": 85,
-            "armor": "",
+            "armor": "No",
             "damage": 0,
             "weapon": "No",
             "stats": {
@@ -1596,7 +1596,7 @@
             "defense": 0,
             "hp_max": 95,
             "hp_current": 95,
-            "armor": "",
+            "armor": "No",
             "damage": 0,
             "weapon": "No",
             "stats": {
@@ -1646,7 +1646,7 @@
             "defense": 0,
             "hp_max": 110,
             "hp_current": 110,
-            "armor": "",
+            "armor": "No",
             "damage": 0,
             "weapon": "No",
             "stats": {
@@ -1696,7 +1696,7 @@
             "defense": 0,
             "hp_max": 80,
             "hp_current": 80,
-            "armor": "",
+            "armor": "No",
             "damage": 0,
             "weapon": "No",
             "stats": {
@@ -1751,7 +1751,7 @@
             "defense": 0,
             "hp_max": 95,
             "hp_current": 95,
-            "armor": "",
+            "armor": "No",
             "damage": 0,
             "weapon": "No",
             "stats": {
@@ -1806,7 +1806,7 @@
             "defense": 50,
             "hp_max": 95,
             "hp_current": 95,
-            "armor": "",
+            "armor": "No",
             "damage": 45,
             "weapon": "Natural",
             "stats": {
@@ -1851,7 +1851,7 @@
             "defense": 50,
             "hp_max": 105,
             "hp_current": 105,
-            "armor": "",
+            "armor": "No",
             "damage": 50,
             "weapon": "Natural",
             "stats": {
@@ -1896,7 +1896,7 @@
             "defense": 0,
             "hp_max": 300,
             "hp_current": 300,
-            "armor": "Natural 3",
+            "armor": 3,
             "damage": 55,
             "weapon": "Natural",
             "stats": {
@@ -1937,7 +1937,7 @@
             "defense": 0,
             "hp_max": 310,
             "hp_current": 310,
-            "armor": "Natural 3",
+            "armor": 3,
             "damage": 55,
             "weapon": "Natural",
             "stats": {
@@ -1979,7 +1979,7 @@
             "defense": 0,
             "hp_max": 620,
             "hp_current": 620,
-            "armor": "Natural 4",
+            "armor": 4,
             "damage": 60,
             "weapon": "Natural",
             "stats": {
@@ -2020,7 +2020,7 @@
             "defense": 0,
             "hp_max": 760,
             "hp_current": 760,
-            "armor": "Natural 4",
+            "armor": 4,
             "damage": 60,
             "weapon": "Natural",
             "stats": {
@@ -2063,7 +2063,7 @@
             "defense": 0,
             "hp_max": 1600,
             "hp_current": 1600,
-            "armor": "Natural 6",
+            "armor": 6,
             "damage": 80,
             "weapon": "Natural",
             "stats": {
@@ -2104,7 +2104,7 @@
             "defense": 40,
             "hp_max": 75,
             "hp_current": 75,
-            "armor": "Natural 4",
+            "armor": 4,
             "damage": 40,
             "weapon": "Natural",
             "stats": {
@@ -2143,7 +2143,7 @@
             "defense": 120,
             "hp_max": 140,
             "hp_current": 140,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 50,
             "weapon": "Garras de luz",
             "stats": {
@@ -2183,7 +2183,7 @@
             "defense": 120,
             "hp_max": 125,
             "hp_current": 125,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 40,
             "weapon": "Mordisco",
             "stats": {
@@ -2241,7 +2241,7 @@
             "defense": 0,
             "hp_max": 960,
             "hp_current": 960,
-            "armor": "Natural 4",
+            "armor": 4,
             "damage": 80,
             "weapon": "Aplastamiento / Presa",
             "stats": {
@@ -2282,7 +2282,7 @@
             "defense": 110,
             "hp_max": 125,
             "hp_current": 125,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 50,
             "weapon": "Garras de sombra",
             "stats": {
@@ -2322,7 +2322,7 @@
             "defense": 250,
             "hp_max": 210,
             "hp_current": 210,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 100,
             "weapon": "Alabarda / Espada larga",
             "stats": {
@@ -2376,7 +2376,7 @@
             "defense": 180,
             "hp_max": 130,
             "hp_current": 130,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 40,
             "weapon": "Golpe de viento",
             "stats": {
@@ -2427,7 +2427,7 @@
             "defense": 160,
             "hp_max": 210,
             "hp_current": 210,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 100,
             "weapon": "Hacha de guerra / Garras",
             "stats": {
@@ -2528,7 +2528,7 @@
             "defense": 170,
             "hp_max": 170,
             "hp_current": 170,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 60,
             "weapon": "Cuchillas de agua",
             "stats": {
@@ -2809,7 +2809,7 @@
             "defense": 0,
             "hp_max": 345,
             "hp_current": 345,
-            "armor": "Natural 3",
+            "armor": 3,
             "damage": 20,
             "weapon": "Natural",
             "stats": {
@@ -2848,7 +2848,7 @@
             "defense": 140,
             "hp_max": 380,
             "hp_current": 380,
-            "armor": "Natural 5",
+            "armor": "Natural",
             "damage": 100,
             "weapon": "Garras y huesos",
             "stats": {
@@ -2885,7 +2885,7 @@
             "defense": 110,
             "hp_max": 130,
             "hp_current": 130,
-            "armor": "Natural 4",
+            "armor": "Natural",
             "damage": 60,
             "weapon": "Garras y fauces",
             "stats": {
@@ -2927,7 +2927,7 @@
             "defense": 0,
             "hp_max": 8565,
             "hp_current": 8565,
-            "armor": "Natural 10",
+            "armor": 10,
             "damage": 200,
             "weapon": "Pilar de almas / Apéndices",
             "stats": {
@@ -2967,7 +2967,7 @@
             "defense": 230,
             "hp_max": 275,
             "hp_current": 275,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 120,
             "weapon": "Garras de sombra",
             "stats": {
@@ -3061,7 +3061,7 @@
             "defense": 240,
             "hp_max": 240,
             "hp_current": 240,
-            "armor": "Completa",
+            "armor": "Armadura Completa",
             "damage": 80,
             "weapon": "Lanza de luz",
             "stats": {
@@ -3144,7 +3144,7 @@
             "defense": 250,
             "hp_max": 210,
             "hp_current": 210,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 100,
             "weapon": "Cuchilla de viento",
             "stats": {
@@ -3480,7 +3480,7 @@
             "defense": 160,
             "hp_max": 160,
             "hp_current": 160,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 50,
             "weapon": "Instrumento de venganza",
             "stats": {
@@ -3520,7 +3520,7 @@
             "defense": 275,
             "hp_max": 620,
             "hp_current": 620,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 190,
             "weapon": "Mezira / Akamuth / Coletazo",
             "stats": {
@@ -3562,7 +3562,7 @@
             "defense": 10,
             "hp_max": 150,
             "hp_current": 150,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 15,
             "weapon": "Combate desarmado",
             "stats": {
@@ -3607,7 +3607,7 @@
             "defense": 130,
             "hp_max": 115,
             "hp_current": 115,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 70,
             "weapon": "Garras espectrales",
             "stats": {
@@ -3647,7 +3647,7 @@
             "defense": 135,
             "hp_max": 140,
             "hp_current": 140,
-            "armor": "Natural escamas 4",
+            "armor": "Escamas 4",
             "damage": 70,
             "weapon": "Fauces / Cuchillas encadenadas",
             "stats": {
@@ -3688,7 +3688,7 @@
             "defense": 180,
             "hp_max": 185,
             "hp_current": 185,
-            "armor": "Placas",
+            "armor": "Variable",
             "damage": 140,
             "weapon": "Mandoble",
             "stats": {
@@ -3735,7 +3735,7 @@
             "defense": 55,
             "hp_max": 85,
             "hp_current": 85,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 20,
             "weapon": "Garras",
             "stats": {
@@ -3860,7 +3860,7 @@
             "defense": 100,
             "hp_max": 100,
             "hp_current": 100,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 50,
             "weapon": "Mordisco venenoso / Seda",
             "stats": {
@@ -3903,7 +3903,7 @@
             "defense": 170,
             "hp_max": 170,
             "hp_current": 170,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 90,
             "weapon": "Garras de llamas",
             "stats": {
@@ -3944,7 +3944,7 @@
             "defense": 200,
             "hp_max": 300,
             "hp_current": 300,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 110,
             "weapon": "Garras / Fauces / Cola",
             "stats": {
@@ -3988,7 +3988,7 @@
             "defense": 150,
             "hp_max": 235,
             "hp_current": 235,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 80,
             "weapon": "Garras de distorsión",
             "stats": {
@@ -4157,7 +4157,7 @@
             "defense": 10,
             "hp_max": 245,
             "hp_current": 245,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 20,
             "weapon": "Combate desarmado",
             "stats": {
@@ -4201,7 +4201,7 @@
             "defense": 0,
             "hp_max": 190,
             "hp_current": 190,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 5,
             "weapon": "Toque de cenizas",
             "stats": {
@@ -4244,7 +4244,7 @@
             "defense": 180,
             "hp_max": 175,
             "hp_current": 175,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 50,
             "weapon": "Puños de Diamante",
             "stats": {
@@ -4500,7 +4500,7 @@
             "defense": 70,
             "hp_max": 70,
             "hp_current": 70,
-            "armor": "Natural 2",
+            "armor": "Natural",
             "damage": 55,
             "weapon": "Espada larga",
             "stats": {
@@ -4540,7 +4540,7 @@
             "defense": 240,
             "hp_max": 300,
             "hp_current": 300,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 120,
             "weapon": "Garras de vacío",
             "stats": {
@@ -4578,7 +4578,7 @@
             "defense": 75,
             "hp_max": 100,
             "hp_current": 100,
-            "armor": "",
+            "armor": "N/A",
             "damage": 0,
             "weapon": "Poltergeist",
             "stats": {
@@ -4613,7 +4613,7 @@
             "defense": 105,
             "hp_max": 110,
             "hp_current": 110,
-            "armor": "",
+            "armor": "N/A",
             "damage": 0,
             "weapon": "Poltergeist mayor",
             "stats": {
@@ -4648,7 +4648,7 @@
             "defense": 170,
             "hp_max": 135,
             "hp_current": 135,
-            "armor": "",
+            "armor": "N/A",
             "damage": 0,
             "weapon": "Poltergeist mayor",
             "stats": {
@@ -4803,7 +4803,7 @@
             "defense": 100,
             "hp_max": 110,
             "hp_current": 110,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 50,
             "weapon": "Fauces y Garras",
             "stats": {
@@ -4846,7 +4846,7 @@
             "defense": 10,
             "hp_max": 115,
             "hp_current": 115,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 60,
             "weapon": "Espina de madera",
             "stats": {
@@ -4927,7 +4927,7 @@
             "defense": 40,
             "hp_max": 60,
             "hp_current": 60,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 25,
             "weapon": "Latigazos",
             "stats": {
@@ -4962,7 +4962,7 @@
             "defense": 155,
             "hp_max": 115,
             "hp_current": 115,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 60,
             "weapon": "Garras",
             "stats": {
@@ -5001,7 +5001,7 @@
             "defense": 70,
             "hp_max": 60,
             "hp_current": 60,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 40,
             "weapon": "Fauces",
             "stats": {
@@ -5074,7 +5074,7 @@
             "defense": 5,
             "hp_max": 125,
             "hp_current": 125,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 15,
             "weapon": "Combate desarmado",
             "stats": {
@@ -5378,7 +5378,7 @@
             "defense": 60,
             "hp_max": 65,
             "hp_current": 65,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 30,
             "weapon": "Aguijón",
             "stats": {
@@ -5528,7 +5528,7 @@
             "defense": 100,
             "hp_max": 95,
             "hp_current": 95,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 40,
             "weapon": "Aguja",
             "stats": {
@@ -5566,7 +5566,7 @@
             "defense": 155,
             "hp_max": 110,
             "hp_current": 110,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 45,
             "weapon": "Agujas",
             "stats": {
@@ -5604,7 +5604,7 @@
             "defense": 130,
             "hp_max": 145,
             "hp_current": 145,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 45,
             "weapon": "Garras venenosas",
             "stats": {
@@ -5755,7 +5755,7 @@
             "defense": 10,
             "hp_max": 180,
             "hp_current": 180,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 50,
             "weapon": "Descarga espectral",
             "stats": {
@@ -5793,7 +5793,7 @@
             "defense": 275,
             "hp_max": 400,
             "hp_current": 400,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 190,
             "weapon": "Longinus",
             "stats": {
@@ -5831,7 +5831,7 @@
             "defense": 350,
             "hp_max": 490,
             "hp_current": 490,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 200,
             "weapon": "Longinus",
             "stats": {
@@ -5869,7 +5869,7 @@
             "defense": 155,
             "hp_max": 295,
             "hp_current": 295,
-            "armor": "Peto",
+            "armor": "Tanko",
             "damage": 125,
             "weapon": "Ikusaguruma",
             "stats": {
@@ -5906,7 +5906,7 @@
             "defense": 225,
             "hp_max": 440,
             "hp_current": 440,
-            "armor": "Placas",
+            "armor": "Tanko",
             "damage": 125,
             "weapon": "Ikusaguruma",
             "stats": {
@@ -6018,7 +6018,7 @@
             "defense": 195,
             "hp_max": 160,
             "hp_current": 160,
-            "armor": "Natural 6",
+            "armor": "Natural",
             "damage": 100,
             "weapon": "Tormenta de agujas",
             "stats": {
@@ -6056,7 +6056,7 @@
             "defense": 60,
             "hp_max": 65,
             "hp_current": 65,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 40,
             "weapon": "Golpe de aire",
             "stats": {
@@ -6207,7 +6207,7 @@
             "defense": 180,
             "hp_max": 250,
             "hp_current": 250,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 100,
             "weapon": "Armas de sangre",
             "stats": {
@@ -6283,7 +6283,7 @@
             "defense": 0,
             "hp_max": 580,
             "hp_current": 580,
-            "armor": "Natural escamas 4",
+            "armor": "Escamas 4",
             "damage": 50,
             "weapon": "Mordisco",
             "stats": {
@@ -6320,7 +6320,7 @@
             "defense": 0,
             "hp_max": 215,
             "hp_current": 215,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 0,
             "weapon": "Locura",
             "stats": {
@@ -6431,7 +6431,7 @@
             "defense": 195,
             "hp_max": 250,
             "hp_current": 250,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 75,
             "weapon": "Tamashi no Buki",
             "stats": {
@@ -6466,7 +6466,7 @@
             "defense": 270,
             "hp_max": 325,
             "hp_current": 325,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 90,
             "weapon": "Tamashi no Buki",
             "stats": {
@@ -6501,7 +6501,7 @@
             "defense": 0,
             "hp_max": 2760,
             "hp_current": 2760,
-            "armor": "Natural escamas 7",
+            "armor": "Escamas 7",
             "damage": 135,
             "weapon": "Mordisco",
             "stats": {
@@ -6536,7 +6536,7 @@
             "defense": 0,
             "hp_max": 3325,
             "hp_current": 3325,
-            "armor": "Natural escamas 8",
+            "armor": "Escamas 8",
             "damage": 160,
             "weapon": "Mordisco",
             "stats": {
@@ -6571,7 +6571,7 @@
             "defense": 170,
             "hp_max": 170,
             "hp_current": 170,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 120,
             "weapon": "Energía dual",
             "stats": {
@@ -6606,7 +6606,7 @@
             "defense": 5,
             "hp_max": 110,
             "hp_current": 110,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 45,
             "weapon": "Garras del placer",
             "stats": {
@@ -6678,7 +6678,7 @@
             "defense": 205,
             "hp_max": 230,
             "hp_current": 230,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 75,
             "weapon": "Guadaña de almas",
             "stats": {
@@ -6756,7 +6756,7 @@
             "defense": 40,
             "hp_max": 55,
             "hp_current": 55,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 40,
             "weapon": "Fauces",
             "stats": {
@@ -6811,14 +6811,19 @@
             "abilities": {
                 "Advertir": 120,
                 "Buscar": 100,
-                "Sigilo": 80,
                 "Intimidar": 140,
                 "Proezas de fuerza": 130,
                 "Resistir el dolor": 120,
                 "Frialdad": 110,
-                "Ocultismo": 100,
-                "Valoraci?n m?gica": 100,
-                "Rastrear": 90
+                "Ocultismo": 200,
+                "Valoraci?n m?gica": 200,
+                "Ciencia": 120,
+                "Medicina": 120,
+                "Herbolaria": 80,
+                "Venenos": 60,
+                "Historia": 200,
+                "Memorizar": 100,
+                "Tasaci?n": 60
             },
             "magic": {
                 "proyeccion_magica": 150,
@@ -6847,7 +6852,7 @@
             "defense": 55,
             "hp_max": 100,
             "hp_current": 100,
-            "armor": "",
+            "armor": "No",
             "damage": 50,
             "weapon": "Dos hachas peque?as",
             "stats": {
@@ -6980,7 +6985,7 @@
             "defense": 70,
             "hp_max": 110,
             "hp_current": 110,
-            "armor": "",
+            "armor": "No",
             "damage": 30,
             "weapon": "Daga",
             "stats": {
@@ -7091,7 +7096,7 @@
             "defense": 30,
             "hp_max": 55,
             "hp_current": 55,
-            "armor": "",
+            "armor": "Ninguna",
             "damage": 25,
             "weapon": "Estilete",
             "stats": {
@@ -7233,7 +7238,151 @@
                 "RM": 30,
                 "RP": 30
             },
-            "special": "Constructo; guardiana; armaz?n reforzado; sin dolor",
+            "special": "Constructo; guardiana; armazon reforzado; sin dolor",
+            "manual": ""
+        },
+        {
+            "id": 172,
+            "name": "Caimus Legna",
+            "category": "Comunes",
+            "class_": "Explorador",
+            "level": 6,
+            "turn": 75,
+            "attack": 165,
+            "defense": 155,
+            "hp_max": 145,
+            "hp_current": 145,
+            "armor": "Placas",
+            "damage": 55,
+            "weapon": "Artes marciales",
+            "stats": {
+                "AGI": 9,
+                "DES": 10,
+                "CON": 8,
+                "FUE": 8,
+                "PER": 10,
+                "INT": 8,
+                "VOL": 8,
+                "POD": 7
+            },
+            "abilities": {
+                "Atletismo": 100,
+                "Acrobacias": 85,
+                "Sigilo": 110,
+                "Ocultarse": 95,
+                "Trepar": 80,
+                "Nadar": 55,
+                "Advertir": 130,
+                "Buscar": 120,
+                "Rastrear": 110,
+                "Montar": 70,
+                "Trampería": 85,
+                "Animales": 55,
+                "Ocultismo": 90,
+                "Historia": 65,
+                "Intimidar": 75,
+                "Frialdad": 70,
+                "Liderazgo": 65
+            },
+            "resistances": {
+                "RF": 65,
+                "RE": 65,
+                "RV": 65,
+                "RM": 60,
+                "RP": 65
+            },
+            "special": "Mercenario; Nephilim Ebudan (origen desconocido para él); Sue'Aman: despertar a Ygoronath; sincronizado involuntariamente con el subconsciente onírico del dragón; obsesión creciente y deterioro de la cordura; busca reunir artefactos sobrenaturales en el corazón del Bosque Inanimado; mantiene un Pacto con Zarachzafir.",
+            "manual": ""
+        },
+        {
+            "id": 173,
+            "name": "Zarachzafir",
+            "category": "Criaturas",
+            "class_": "Guerrero",
+            "level": 3,
+            "turn": 55,
+            "attack": 85,
+            "defense": 75,
+            "hp_max": 950,
+            "hp_current": 950,
+            "armor": "Natural escamas 3",
+            "damage": 65,
+            "weapon": "Garras / Mordisco / Aliento / Coletazo",
+            "stats": {
+                "AGI": 7,
+                "DES": 8,
+                "CON": 9,
+                "FUE": 9,
+                "PER": 8,
+                "INT": 7,
+                "VOL": 8,
+                "POD": 9
+            },
+            "abilities": {
+                "Intimidar": 45,
+                "Advertir": 65,
+                "Buscar": 55,
+                "Historia": 40,
+                "Ocultismo": 40,
+                "Proezas de fuerza": 65,
+                "Resistir el dolor": 55,
+                "Persuasión": 35
+            },
+            "resistances": {
+                "RF": 55,
+                "RE": 55,
+                "RV": 55,
+                "RM": 65,
+                "RP": 45
+            },
+            "special": "Cría de Ygoronath; dragón joven todavía lejos del poder de su padre. Posee garras, mordisco, cola y un aliento aún limitado; puede volar y cuenta con escamas resistentes, sentidos agudos y una capacidad de regeneración incipiente. Ha despertado y establecido un Pacto con Caimus Legna, a quien ayuda voluntariamente a devolver a su padre al mundo. Perfil de combate reajustado como criatura de nivel 3.",
+            "manual": ""
+        },
+        {
+            "id": 174,
+            "name": "Ygoronath",
+            "category": "Criaturas",
+            "class_": "Warlock",
+            "level": 7,
+            "turn": 70,
+            "attack": 205,
+            "defense": 185,
+            "hp_max": 3400,
+            "hp_current": 3400,
+            "armor": "Natural escamas 7",
+            "damage": 165,
+            "weapon": "Garras / Mordisco / Aliento / Coletazo",
+            "stats": {
+                "AGI": 7,
+                "DES": 10,
+                "CON": 15,
+                "FUE": 15,
+                "PER": 11,
+                "INT": 13,
+                "VOL": 14,
+                "POD": 15
+            },
+            "abilities": {
+                "Intimidar": 120,
+                "Advertir": 125,
+                "Buscar": 110,
+                "Historia": 115,
+                "Memorizar": 105,
+                "Ocultismo": 130,
+                "Valoración mágica": 120,
+                "Proezas de fuerza": 125,
+                "Resistir el dolor": 120,
+                "Persuasión": 100,
+                "Frialdad": 110
+            },
+            "resistances": {
+                "RF": 105,
+                "RE": 105,
+                "RV": 105,
+                "RM": 125,
+                "RP": 95
+            },
+            "special": "Dragón adulto de gran antigüedad, vinculado al subconsciente onírico del Bosque Inanimado; actualmente dormido y no manifestado plenamente. Su despertar requiere la reunión de numerosos artefactos sobrenaturales en el corazón del bosque. La sincronización onírica con Caimus Legna provoca sueños, impulsos y resonancias mentales; el despertar podría tener consecuencias catastróficas. Perfil de combate reajustado a nivel 7: poderoso para su nivel, pero no una entidad de nivel épico.",
             "manual": ""
         }
     ]
