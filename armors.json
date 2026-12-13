@@ -314,6 +314,51 @@
         "Frio": 12,
         "Energia": 0
     },
+    "natural escamas 2": {
+        "Filo": 2,
+        "Contundente": 2,
+        "Penetrante": 2,
+        "Calor": 2,
+        "Electricidad": 2,
+        "Frio": 2,
+        "Energia": 1
+    },
+    "natural escamas 3": {
+        "Filo": 3,
+        "Contundente": 3,
+        "Penetrante": 3,
+        "Calor": 3,
+        "Electricidad": 3,
+        "Frio": 3,
+        "Energia": 2
+    },
+    "natural escamas 4": {
+        "Filo": 4,
+        "Contundente": 4,
+        "Penetrante": 4,
+        "Calor": 4,
+        "Electricidad": 4,
+        "Frio": 4,
+        "Energia": 3
+    },
+    "natural escamas 5": {
+        "Filo": 5,
+        "Contundente": 5,
+        "Penetrante": 5,
+        "Calor": 5,
+        "Electricidad": 5,
+        "Frio": 5,
+        "Energia": 4
+    },
+    "Natural escamas 6": {
+        "Filo": 6,
+        "Contundente": 6,
+        "Penetrante": 6,
+        "Calor": 6,
+        "Electricidad": 6,
+        "Frio": 6,
+        "Energia": 5
+    },
     "Natural escamas 7": {
         "Filo": 7,
         "Contundente": 7,
