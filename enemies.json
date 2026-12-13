@@ -7305,7 +7305,7 @@
             "defense": 75,
             "hp_max": 950,
             "hp_current": 950,
-            "armor": "Natural escamas 3",
+            "armor": "natural escamas 3",
             "damage": 65,
             "weapon": "Garras / Mordisco / Aliento / Coletazo",
             "stats": {
@@ -7349,7 +7349,7 @@
             "defense": 185,
             "hp_max": 3400,
             "hp_current": 3400,
-            "armor": "Natural escamas 7",
+            "armor": "natural escamas 7",
             "damage": 165,
             "weapon": "Garras / Mordisco / Aliento / Coletazo",
             "stats": {
